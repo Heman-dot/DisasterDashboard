@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #0f172a;
+  color: white;
+}
+
+.container {
+  width: 95%;
+  margin: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+}
+
+button {
+  padding: 8px 14px;
+  background: #22c55e;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.main {
+  display: grid;
+  grid-template-columns: 200px 1fr 300px;
+  gap: 10px;
+    height: 85vh;   
+
+}
+
+#map {
+  height: 85vh;
+    width: 100%;
+  border-radius: 10px;
+}
+
+.legend {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.dot {
+  height: 10px;
+  width: 10px;
+  display: inline-block;
+  border-radius: 50%;
+  margin-right: 8px;
+}
+
+.red { background: red; }
+.blue { background: blue; }
+.green { background: green; }
+.orange { background: orange; }
+.gray { background: gray; }
+
+.details {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+}
