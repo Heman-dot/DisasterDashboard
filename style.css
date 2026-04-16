@@ -65,3 +65,13 @@ button {
   padding: 15px;
   border-radius: 10px;
 }
+#searchBox {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+  width: 200px;
+  background: #1e293b;
+  color: white;
+  font-size:14px;
+}

@@ -14,7 +14,12 @@
 
     <header>
       <h1>🌍 Disaster Dashboard</h1>
-      <button onclick="loadEvents()">Refresh</button>
+      <div>
+        <button onclick="loadEvents()">Refresh</button>
+        <input type="text" id="searchBox" placeholder="Search location..." />
+        <button onclick="searchLocation()">Search</button>
+        <button onclick="resetMap()">Reset</button>
+      </div>
     </header>
 
     <div class="main">
